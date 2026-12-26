@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you read this painting? · Kali Birdsall</title>
+<meta name="description" content="A small interactive game: find the six hidden meanings in a 17th-century Dutch flower painting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="cs dark">
+  <main class="page">
+    <header class="top">
+      <a class="me" href="https://kalibirdsall.com">Kali Birdsall</a>
+      <a class="arw" href="https://kalibirdsall.com">See the full Arrange case study <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </header>
+    <div class="g12">
+      <div class="paint-col">
+<figure style="margin: 0; width: fit-content; max-width: 100%">
+          <div class="pframe"><canvas class="pf-c" aria-hidden="true"></canvas>
+          <div class="paint" id="paint">
+            <img src="images/van-der-ast.jpg" alt="Balthasar van der Ast, Flowers in a Vase with Shells and Insects: tulips, an iris, roses and carnations in a dark jug, with shells, a grasshopper and fallen petals on the ledge" style="display: block; width: auto; height: auto; max-width: 100%; max-height: max(500px, min(712px, calc(100vh - 158px))); aspect-ratio: 1100 / 1484">
+          <button type="button" class="hs hs-r" data-hs="tulip" style="left: 25.5%; top: 56%" aria-describedby="tip-tulip"><span class="sr">The flamed tulip</span><svg class="hs-star" width="12" height="12" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg><span class="tip" id="tip-tulip" role="tooltip"><b>Worth a small fortune</b>Tulips with red flames like this were the most prized during tulip mania. Nobody knew the streaks came from a virus.</span></button>
+          <button type="button" class="hs hs-r hs-t" data-hs="grasshopper" style="left: 37%; top: 85%" aria-describedby="tip-grasshopper"><span class="sr">The grasshopper</span><svg class="hs-star" width="12" height="12" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg><span class="tip" id="tip-grasshopper" role="tooltip"><b>Beautiful, and hungry</b>Grasshoppers destroy plants and live only one short season, so this one hints that the whole bouquet will soon be gone. Van der Ast painted them so often they became one of his signatures.</span></button>
+          <button type="button" class="hs hs-l hs-b" data-hs="butterfly" style="left: 70%; top: 5.5%" aria-describedby="tip-butterfly"><span class="sr">The butterfly</span><svg class="hs-star" width="12" height="12" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg><span class="tip" id="tip-butterfly" role="tooltip"><b>A soul set free</b>Caterpillar to wings: the butterfly stood for the soul rising after death.</span></button>
+          <button type="button" class="hs hs-l" data-hs="rose" style="left: 56.5%; top: 66%" aria-describedby="tip-rose"><span class="sr">The whole bouquet</span><svg class="hs-star" width="12" height="12" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg><span class="tip" id="tip-rose" role="tooltip"><b>An impossible bouquet</b>These flowers bloom months apart, so they could never have been in a vase together. Painters studied each one in its own season, then combined them into a bouquet that never existed.</span></button>
+          <button type="button" class="hs hs-l hs-t" data-hs="shell" style="left: 82%; top: 92%" aria-describedby="tip-shell"><span class="sr">The shell</span><svg class="hs-star" width="12" height="12" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg><span class="tip" id="tip-shell" role="tooltip"><b>Treasure from across the world</b>Exotic shells came in on Dutch trading ships and sold for huge sums. Unlike flowers, they never fade.</span></button>
+          <button type="button" class="hs hs-l hs-t" data-hs="petals" style="left: 69%; top: 92%" aria-describedby="tip-petals"><span class="sr">The fallen petals</span><svg class="hs-star" width="12" height="12" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg><span class="tip" id="tip-petals" role="tooltip"><b>Already dying</b>A few petals have dropped. Even at its peak, the bouquet is starting to fade.</span></button>
+          </div>
+          </div>
+          <figcaption style="width: 0; min-width: 100%; margin-top: 12px; font-size: 13px; line-height: 1.5; color: #77737F">Balthasar van der Ast, Flowers in a Vase with Shells and Insects, about 1630. Photo © The National Gallery, London</figcaption>
+        </figure>
+      </div>
+      <div class="paint-side">
+        <div class="gm-head"><p class="lab try-it">Try it</p><p class="gm-score" aria-live="polite"><span data-hs-n>0</span><span class="gm-of">/6</span><span class="sr"> details found</span></p></div>
+        <h3 class="h3" style="margin-top: 14px">Can you read this painting?</h3>
+        <p class="p" style="margin-top: 14px">Six details hide a meaning. <span class="hs-how">Hover</span> the glowing dots to collect them.</p>
+        <ol class="slots" data-slots>
+          <li class="slot"><span class="slot-ic" aria-hidden="true"><i>?</i><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg></span><span class="slot-tx"><b>Hidden meaning</b><span>Not found yet</span></span></li>
+          <li class="slot"><span class="slot-ic" aria-hidden="true"><i>?</i><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg></span><span class="slot-tx"><b>Hidden meaning</b><span>Not found yet</span></span></li>
+          <li class="slot"><span class="slot-ic" aria-hidden="true"><i>?</i><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg></span><span class="slot-tx"><b>Hidden meaning</b><span>Not found yet</span></span></li>
+          <li class="slot"><span class="slot-ic" aria-hidden="true"><i>?</i><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg></span><span class="slot-tx"><b>Hidden meaning</b><span>Not found yet</span></span></li>
+          <li class="slot"><span class="slot-ic" aria-hidden="true"><i>?</i><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg></span><span class="slot-tx"><b>Hidden meaning</b><span>Not found yet</span></span></li>
+          <li class="slot"><span class="slot-ic" aria-hidden="true"><i>?</i><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg></span><span class="slot-tx"><b>Hidden meaning</b><span>Not found yet</span></span></li>
+        </ol>
+        <div class="gm-done" data-hs-done aria-live="polite">
+          <p class="gm-done-t"><svg width="13" height="13" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M11 3v16M3 11h16M5.3 5.3l11.4 11.4M16.7 5.3L5.3 16.7"/></g><circle cx="11" cy="11" r="2.8" fill="currentColor"/></svg>Painting decoded</p>
+          <p class="gm-done-p">Most visitors walk past every one of these. Now you know what they mean.</p>
+          <button type="button" class="gm-again" data-hs-reset>Play again</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">Built by Kali Birdsall in plain HTML, CSS and JavaScript, as part of <a href="https://kalibirdsall.com">Arrange</a>, a VR still life you play like an instrument. The pixel frame is drawn on a canvas and fills in as you find each detail.</p>
+  </main>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
