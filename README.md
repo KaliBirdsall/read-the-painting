@@ -10,7 +10,7 @@ A small interactive game about a 17th-century Dutch still life. Six glowing dots
 
 Case studies tend to be long walls of text that people skim. I wanted mine to be something you play, so I turned the opening of the Arrange case study into a small game.
 
-It also does a job the text can't do on its own. Arrange started from one observation: most people give a painting less than half a minute and walk past the symbols the painter hid in it. Instead of telling you that, the game lets you feel it. You look at a painting you'd probably glance past, start hunting for the glowing dots, and find that a grasshopper, a few fallen petals and a seashell each carry a meaning. By the time you've found all six, you've spent longer with the painting than most museum visitors do, which is the point Arrange is built around.
+It also makes the case for the project in a way text can't. Arrange started from one observation: most people give a painting less than half a minute and walk past the symbols the painter hid in it. Instead of telling you that, the game lets you see it for yourself. You look at a painting you'd probably glance past, start hunting for the glowing dots, and find that a grasshopper, a few fallen petals and a seashell each carry a meaning. A small layer of technology is enough to turn a glance into a closer look. Arrange takes that idea further: instead of explaining the painting, it lets you step inside a still life in VR and build one of your own.
 
 ## How I made it
 
