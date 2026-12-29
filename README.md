@@ -14,10 +14,9 @@ It also makes the case for the project in a way text can't. Arrange started from
 
 ## How I made it
 
-- **Started from the research.** I read about Dutch still life paintings, especially the flower pieces, and picked six details that are easy to spot once you know they're there, and that each say something about beauty, wealth or time running out.
-- **Wrote short, plain captions.** Each meaning is one or two sentences with a short title, so it reads in a few seconds without any art history background.
-- **Made it feel like a game, not a gallery label.** A score counts up to 6, each find fills a slot, and the pixel frame around the painting fills in as you go. When you find the last one, the frame shimmers and you can play again.
-- **Kept it light on hints.** The dots pulse softly until you find them, and the "Try it" pill pulses until your first find, so it's clear what to do without instructions getting in the way.
+- **Started with research.** I read about the symbolism in Dutch still life paintings, especially the flower paintings, and picked details that are easy to spot once you have a little background. Each one says something about how fleeting life and beauty are, a core message of many Dutch still lifes.
+- **Made it feel like a game, not a gallery wall label.** A score counts up as you find each dot and read its caption, and the pixel frame around the painting fills in as you go. When you find the last one, the frame shimmers and you can play again.
+- **Used pulsing dots to draw people in.** The dots pulse to catch your eye, and the "Try it" pill makes it clear there's something to play with.
 - **Designed it for everyone.** It works with a mouse, touch and the keyboard, has screen reader labels, and calms the animation for people who have turned on their device's "reduce motion" setting.
 
 Arrange itself is a VR still life you play like an instrument: each flower you place in the vase adds a voice to the music. See the full case study at [kalibirdsall.com](https://kalibirdsall.com).
